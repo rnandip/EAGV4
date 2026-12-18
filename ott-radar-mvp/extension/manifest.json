@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "OTT Radar India (MVP)",
+  "short_name": "OTT Radar",
+  "description": "Newest Telugu, Hindi and English movies on Indian OTT platforms, with audience and critic ratings.",
+  "version": "0.4.1",
+  "minimum_chrome_version": "116",
+  "permissions": ["storage", "alarms", "sidePanel"],
+  "host_permissions": [
+    "https://api.themoviedb.org/*",
+    "https://www.omdbapi.com/*",
+    "https://api.mdblist.com/*",
+    "https://mdblist.com/*",
+    "https://generativelanguage.googleapis.com/*",
+    "https://api.groq.com/*"
+  ],
+  "optional_host_permissions": ["https://*/*"],
+  "background": {
+    "service_worker": "src/background.js",
+    "type": "module"
+  },
+  "side_panel": {
+    "default_path": "src/sidepanel/sidepanel.html"
+  },
+  "options_page": "src/options/options.html",
+  "action": {
+    "default_title": "OTT Radar: new movies on Indian OTT",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
