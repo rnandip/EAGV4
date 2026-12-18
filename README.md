@@ -18,7 +18,7 @@ OTT Radar is a Chrome extension that shows the newest Telugu, Hindi and English 
 | [ott-radar-mvp/README.md](ott-radar-mvp/README.md) | Install, API keys, features, benchmark |
 | [ott-radar-mvp/SESSION2.md](ott-radar-mvp/SESSION2.md) | Where each Session 2 step is in the code, with excerpts |
 
-**Demo videos:** Part 1 [link] · Part 2 [link]
+**Demo videos:** Part 1 [[linkhttps://www.youtube.com/watch?v=ALR5vSN679Q](https://www.youtube.com/watch?v=ALR5vSN679Q)] · Part 2 [[link](https://www.youtube.com/watch?v=MFr7_t4GcMk)]
 
 ### Quick start
 1. Download this repo (**Code → Download ZIP**) or clone it.
