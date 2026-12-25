@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>OTT Radar · Settings</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <header class="head">
+        <img src="../../icons/icon48.png" alt="" width="40" height="40" />
+        <div>
+          <h1>OTT Radar settings</h1>
+          <p class="muted">Newest Telugu, Hindi and English movies on Indian OTT platforms, with ratings.</p>
+        </div>
+      </header>
+
+      <form id="form" novalidate>
+        <section class="card">
+          <h2>1. TMDB API key <span class="req">required</span></h2>
+          <p class="help">
+            Free for personal use. Sign in at
+            <a href="https://www.themoviedb.org/settings/api" target="_blank" rel="noopener">themoviedb.org → Settings → API</a>,
+            choose <em>Developer</em>, then paste either the <em>API Key</em> or the <em>API Read Access Token</em>.
+          </p>
+          <div class="field">
+            <input id="tmdbKey" type="password" autocomplete="off" spellcheck="false" placeholder="API key or read access token" aria-label="TMDB API key" />
+            <button type="button" class="ghost" data-reveal="tmdbKey">Show</button>
+            <button type="button" id="testTmdb">Test</button>
+          </div>
+          <p id="tmdbResult" class="result" role="status"></p>
+        </section>
+
+        <section class="card">
+          <h2>2. Ratings keys <span class="opt">optional</span></h2>
+          <p class="help">
+            Without these you still get TMDB user ratings. Add either key for IMDb ratings, Rotten Tomatoes critics and Metacritic.
+            MDBList also adds the Rotten Tomatoes audience score. Both free tiers allow about 1,000 lookups a day; the extension stays under that.
+          </p>
+          <label class="lbl" for="mdblistKey">MDBList key (<a href="https://mdblist.com/preferences/" target="_blank" rel="noopener">get one</a>: sign in, then Preferences → API access)</label>
+          <div class="field">
+            <input id="mdblistKey" type="password" autocomplete="off" spellcheck="false" placeholder="MDBList API key" />
+            <button type="button" class="ghost" data-reveal="mdblistKey">Show</button>
+            <button type="button" id="testMdblist">Test</button>
+          </div>
+          <p id="mdblistResult" class="result" role="status"></p>
+
+          <label class="lbl" for="omdbKey">OMDb key (<a href="https://www.omdbapi.com/apikey.aspx" target="_blank" rel="noopener">get one</a>: choose the free plan, then confirm the email)</label>
+          <div class="field">
+            <input id="omdbKey" type="password" autocomplete="off" spellcheck="false" placeholder="OMDb API key" />
+            <button type="button" class="ghost" data-reveal="omdbKey">Show</button>
+            <button type="button" id="testOmdb">Test</button>
+          </div>
+          <p id="omdbResult" class="result" role="status"></p>
+        </section>
+
+        <section class="card">
+          <h2>3. Languages</h2>
+          <div id="languages" class="checks"></div>
+        </section>
+
+        <section class="card">
+          <h2>4. OTT platforms</h2>
+          <p class="help">Only movies streaming on these platforms in India are shown. Leave the recommended set, or pick your own.</p>
+          <div class="row-actions">
+            <button type="button" id="loadProviders">Load platforms from TMDB</button>
+            <button type="button" id="useRecommended" class="ghost">Use recommended</button>
+          </div>
+          <p id="providersResult" class="result" role="status"></p>
+          <div id="providers" class="providers"></div>
+        </section>
+
+        <section class="card">
+          <h2>5. AI assistant <span class="opt">optional · free</span></h2>
+          <p class="help">
+            Powers the <em>Ask</em> box in the side panel. The model picks movies from your list and replies in JSON, which the
+            extension checks against a schema and your catalog. A reply that fails is retried once, with the error sent back to the model.
+            All models here have a free tier; you only need one key.
+          </p>
+          <label class="lbl" for="aiModel">Model</label>
+          <select id="aiModel"></select>
+          <p id="aiModelNote" class="help small"></p>
+
+          <label class="lbl" for="geminiKey">Gemini API key, free (<a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">get one</a>: sign in with Google, then Create API key)</label>
+          <div class="field">
+            <input id="geminiKey" type="password" autocomplete="off" spellcheck="false" placeholder="AIza…" />
+            <button type="button" class="ghost" data-reveal="geminiKey">Show</button>
+            <button type="button" id="testGemini">Test</button>
+          </div>
+          <p id="geminiResult" class="result" role="status"></p>
+
+          <label class="lbl" for="groqKey">Groq API key, free (<a href="https://console.groq.com/keys" target="_blank" rel="noopener">get one</a>: sign up, then Create API Key; no card needed)</label>
+          <div class="field">
+            <input id="groqKey" type="password" autocomplete="off" spellcheck="false" placeholder="gsk_…" />
+            <button type="button" class="ghost" data-reveal="groqKey">Show</button>
+            <button type="button" id="testGroq">Test</button>
+          </div>
+          <p id="groqResult" class="result" role="status"></p>
+
+          <div class="grid">
+            <label class="lbl">JSON mode
+              <select id="aiNative">
+                <option value="false">Schema in the prompt + validation</option>
+                <option value="true">Provider's JSON-schema mode + validation</option>
+              </select>
+            </label>
+            <label class="lbl">Gemini thinking
+              <select id="geminiThinking">
+                <option value="low">Low (fastest)</option>
+                <option value="medium">Medium</option>
+                <option value="high">High (slowest)</option>
+              </select>
+            </label>
+          </div>
+          <p class="help small">
+            Keys are stored only in this browser and sent only to Google or Groq. Free tiers limit how many requests you can
+            make per minute and per day; Google may use free-tier prompts to improve its products.
+            <a href="../bench/bench.html" target="_blank" rel="noopener">Open the benchmark</a> to compare both models on a fixed task set.
+          </p>
+        </section>
+
+        <details class="card">
+          <summary><h2>Advanced</h2></summary>
+          <div class="grid">
+            <label class="lbl">Movies per language
+              <select id="moviesPerLanguage">
+                <option value="20">20</option>
+                <option value="40">40</option>
+                <option value="60">60</option>
+              </select>
+            </label>
+            <label class="lbl">Released within the last
+              <select id="lookbackDays">
+                <option value="90">3 months</option>
+                <option value="180">6 months</option>
+                <option value="365">12 months</option>
+              </select>
+            </label>
+            <label class="lbl">Refresh every
+              <select id="refreshHours">
+                <option value="3">3 hours</option>
+                <option value="6">6 hours</option>
+                <option value="12">12 hours</option>
+                <option value="24">24 hours</option>
+              </select>
+            </label>
+          </div>
+          <label class="lbl" for="proxyUrl">TMDB proxy URL (only if your network blocks TMDB)</label>
+          <input id="proxyUrl" type="url" placeholder="https://your-proxy.your-name.workers.dev" spellcheck="false" />
+          <p class="help small">
+            Some Indian networks, Jio in particular, block TMDB. First try changing your DNS to 8.8.8.8 or 9.9.9.9.
+            If that doesn't work, deploy the small Cloudflare Worker in the <code>proxy</code> folder and paste its URL here.
+          </p>
+        </details>
+
+        <div class="savebar">
+          <p id="saveResult" class="result" role="status"></p>
+          <button type="submit" class="primary">Save and refresh</button>
+        </div>
+      </form>
+
+      <footer class="about">
+        <p id="tmdbNotice"></p>
+        <p>Where-to-watch data is provided by JustWatch through TMDB. Your keys and data stay in this browser; the extension only talks to TMDB, OMDb, MDBList and your proxy, if you set one.</p>
+      </footer>
+    </main>
+    <script type="module" src="options.js"></script>
+  </body>
+</html>

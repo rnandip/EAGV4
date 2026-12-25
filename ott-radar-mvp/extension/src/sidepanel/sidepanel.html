@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>OTT Radar</title>
+    <link rel="stylesheet" href="sidepanel.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="brand">
+        <img src="../../icons/icon32.png" alt="" width="24" height="24" />
+        <div>
+          <h1>OTT Radar</h1>
+          <p id="status" class="status" aria-live="polite">Loading…</p>
+        </div>
+      </div>
+      <div class="actions">
+        <button id="refreshBtn" class="icon-btn" type="button" aria-label="Refresh now" title="Refresh now">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>
+        </button>
+        <button id="settingsBtn" class="icon-btn" type="button" aria-label="Settings" title="Settings">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <section class="ask" aria-label="Ask OTT Radar">
+      <form id="askForm" class="ask-row" autocomplete="off">
+        <input id="askInput" type="text" maxlength="300" placeholder="Ask: a feel-good Telugu movie on aha" aria-label="Ask OTT Radar for a recommendation" />
+        <button id="askBtn" type="submit" class="ask-btn">Ask</button>
+      </form>
+      <div class="ask-opts">
+        <label class="ask-model-pick">Model
+          <select id="askModel" aria-label="Model for Ask"></select>
+        </label>
+        <label class="ask-demo" title="Demo: deliberately spoil the model's first reply so it fails validation, to show the retry with the error message">
+          <input id="askDemo" type="checkbox" /> Force a retry (demo)
+        </label>
+      </div>
+      <div id="askOut" class="ask-out" aria-live="polite" hidden></div>
+    </section>
+
+    <section class="controls" aria-label="Filters">
+      <div id="langTabs" class="seg" role="tablist" aria-label="Language"></div>
+      <div class="row">
+        <input id="query" type="search" placeholder="Search titles" aria-label="Search titles" />
+        <select id="sort" aria-label="Sort by"></select>
+      </div>
+      <div id="ottChips" class="ott-chips" aria-label="OTT platforms"></div>
+      <div class="row">
+        <select id="labelFilter" aria-label="Show labels"></select>
+        <label class="toggle"><input id="newOnly" type="checkbox" /> <span>Only new on my OTTs</span></label>
+      </div>
+    </section>
+    <p id="sortNote" class="sort-note" role="status" hidden></p>
+
+    <div id="banner" class="banner" hidden></div>
+    <main id="list" class="list"></main>
+
+    <footer class="foot">
+      <details id="legend" class="legend"></details>
+      <p id="tmdbNotice"></p>
+      <p>Where-to-watch data by <a href="https://www.justwatch.com/in" target="_blank" rel="noopener">JustWatch</a>, via <a href="https://www.themoviedb.org/" target="_blank" rel="noopener">TMDB</a>. <span id="ratingSources"></span></p>
+    </footer>
+
+    <script type="module" src="sidepanel.js"></script>
+  </body>
+</html>

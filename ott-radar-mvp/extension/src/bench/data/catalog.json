@@ -1,0 +1,1363 @@
+{
+ "today": "2026-12-18",
+ "note": "Invented titles: models must answer from the catalog, not from memory.",
+ "items": [
+  {
+   "id": 5101,
+   "title": "Godavari Kalalu",
+   "originalTitle": "గోదావరి కలలు",
+   "lang": "te",
+   "releaseDate": "2026-12-12",
+   "year": "2026",
+   "runtime": 156,
+   "genres": [
+    "Drama",
+    "Family"
+   ],
+   "providers": [
+    {
+     "id": 532,
+     "name": "aha"
+    }
+   ],
+   "ratings": {
+    "audience": {
+     "imdb": {
+      "value": 8.1,
+      "votes": 9400
+     },
+     "tmdb": {
+      "value": 7.6,
+      "votes": 41
+     },
+     "rtAudience": null,
+     "letterboxd": null
+    },
+    "critics": {
+     "rt": null,
+     "metacritic": null
+    }
+   }
+  },
+  {
+   "id": 5102,
+   "title": "Rayalaseema Roar",
+   "originalTitle": "రాయలసీమ రోర్",
+   "lang": "te",
+   "releaseDate": "2026-12-05",
+   "year": "2026",
+   "runtime": 168,
+   "genres": [
+    "Action",
+    "Thriller"
+   ],
+   "providers": [
+    {
+     "id": 119,
+     "name": "Amazon Prime Video"
+    }
+   ],
+   "ratings": {
+    "audience": {
+     "imdb": {
+      "value": 7.4,
+      "votes": 22000
+     },
+     "tmdb": {
+      "value": 7.1,
+      "votes": 88
+     },
+     "rtAudience": null,
+     "letterboxd": null
+    },
+    "critics": {
+     "rt": null,
+     "metacritic": null
+    }
+   }
+  },
+  {
+   "id": 5103,
+   "title": "Vennela Rathri",
+   "originalTitle": "వెన్నెల రాత్రి",
+   "lang": "te",
+   "releaseDate": "2026-12-16",
+   "year": "2026",
+   "runtime": 138,
+   "genres": [
+    "Romance",
+    "Drama"
+   ],
+   "providers": [
+    {
+     "id": 8,
+     "name": "Netflix"
+    }
+   ],
+   "ratings": {
+    "audience": {
+     "imdb": {
+      "value": 8.6,
+      "votes": 420
+     },
+     "tmdb": {
+      "value": 7.9,
+      "votes": 9
+     },
+     "rtAudience": null,
+     "letterboxd": null
+    },
+    "critics": {
+     "rt": null,
+     "metacritic": null
+    }
+   }
+  },
+  {
+   "id": 5104,
+   "title": "Simha Garjana",
+   "originalTitle": "సింహ గర్జన",
+   "lang": "te",
+   "releaseDate": "2026-11-21",
+   "year": "2026",
+   "runtime": 172,
+   "genres": [
+    "Action"
+   ],
+   "providers": [
+    {
+     "id": 2336,
+     "name": "JioHotstar"
+    }
+   ],
+   "ratings": {
+    "audience": {
+     "imdb": {
+      "value": 5.6,
+      "votes": 15000
+     },
+     "tmdb": {
+      "value": 5.9,
+      "votes": 64
+     },
+     "rtAudience": null,
+     "letterboxd": null
+    },
+    "critics": {
+     "rt": null,
+     "metacritic": null
+    }
+   }
+  },
+  {
+   "id": 5105,
+   "title": "Chitti Babu Comedy Club",
+   "originalTitle": "చిట్టిబాబు కామెడీ క్లబ్",
+   "lang": "te",
+   "releaseDate": "2026-11-28",
+   "year": "2026",
+   "runtime": 124,
+   "genres": [
+    "Comedy",
+    "Family"
+   ],
+   "providers": [
+    {
+     "id": 532,
+     "name": "aha"
+    },
+    {
+     "id": 2290,
+     "name": "ETV Win"
+    }
+   ],
+   "ratings": {
+    "audience": {
+     "imdb": {
+      "value": 6.6,
+      "votes": 3100
+     },
+     "tmdb": {
+      "value": 6.5,
+      "votes": 22
+     },
+     "rtAudience": null,
+     "letterboxd": null
+    },
+    "critics": {
+     "rt": null,
+     "metacritic": null
+    }
+   }
+  },
+  {
+   "id": 5106,
+   "title": "Kaasi Yatra",
+   "originalTitle": "కాశీ యాత్ర",
+   "lang": "te",
+   "releaseDate": "2026-10-30",
+   "year": "2026",
+   "runtime": 149,
+   "genres": [
+    "Drama"
+   ],
+   "providers": [
+    {
+     "id": 309,
+     "name": "Sun Nxt"
+    }
+   ],
+   "ratings": {
+    "audience": {
+     "imdb": {
+      "value": 7,
+      "votes": 1200
+     },
+     "tmdb": {
+      "value": 6.8,
+      "votes": 15
+     },
+     "rtAudience": null,
+     "letterboxd": null
+    },
+    "critics": {
+     "rt": null,
+     "metacritic": null
+    }
+   }
+  },
+  {
+   "id": 5107,
+   "title": "Nalla Pilli",
+   "originalTitle": "నల్ల పిల్లి",
+   "lang": "te",
+   "releaseDate": "2026-12-09",
+   "year": "2026",
+   "runtime": 112,
+   "genres": [
+    "Thriller",
+    "Mystery"
+   ],
+   "providers": [
+    {
+     "id": 532,
+     "name": "aha"
+    }
+   ],
+   "ratings": {
+    "audience": {
+     "imdb": {
+      "value": 7.7,
+      "votes": 5600
+     },
+     "tmdb": {
+      "value": 7.2,
+      "votes": 30
+     },
+     "rtAudience": null,
+     "letterboxd": null
+    },
+    "critics": {
+     "rt": null,
+     "metacritic": null
+    }
+   }
+  },
+  {
+   "id": 5108,
+   "title": "Bullet Bandi",
+   "originalTitle": "బుల్లెట్ బండి",
+   "lang": "te",
+   "releaseDate": "2026-09-18",
+   "year": "2026",
+   "runtime": 141,
+   "genres": [
+    "Action",
+    "Comedy"
+   ],
+   "providers": [
+    {
+     "id": 8,
+     "name": "Netflix"
+    }
+   ],
+   "ratings": {
+    "audience": {
+     "imdb": {
+      "value": 6.1,
+      "votes": 18000
+     },
+     "tmdb": {
+      "value": 6,
+      "votes": 120
+     },
+     "rtAudience": null,
+     "letterboxd": null
+    },
+    "critics": {
+     "rt": null,
+     "metacritic": null
+    }
+   }
+  },
+  {
+   "id": 5109,
+   "title": "Ammamma Illu",
+   "originalTitle": "అమ్మమ్మ ఇల్లు",
+   "lang": "te",
+   "releaseDate": "2026-08-22",
+   "year": "2026",
+   "runtime": 131,
+   "genres": [
+    "Family",
+    "Drama"
+   ],
+   "providers": [
+    {
+     "id": 2290,
+     "name": "ETV Win"
+    }
+   ],
+   "ratings": {
+    "audience": {
+     "imdb": {
+      "value": 8.3,
+      "votes": 6200
+     },
+     "tmdb": {
+      "value": 7.8,
+      "votes": 44
+     },
+     "rtAudience": null,
+     "letterboxd": null
+    },
+    "critics": {
+     "rt": null,
+     "metacritic": null
+    }
+   }
+  },
+  {
+   "id": 5110,
+   "title": "Konaseema Diaries",
+   "originalTitle": "కోనసీమ డైరీస్",
+   "lang": "te",
+   "releaseDate": "2026-12-14",
+   "year": "2026",
+   "runtime": 118,
+   "genres": [
+    "Romance",
+    "Comedy"
+   ],
+   "providers": [
+    {
+     "id": 119,
+     "name": "Amazon Prime Video"
+    }
+   ],
+   "ratings": {
+    "audience": {
+     "imdb": null,
+     "tmdb": {
+      "value": 7,
+      "votes": 8
+     },
+     "rtAudience": null,
+     "letterboxd": null
+    },
+    "critics": {
+     "rt": null,
+     "metacritic": null
+    }
+   }
+  },
+  {
+   "id": 5111,
+   "title": "Yuddha Bhoomi",
+   "originalTitle": "యుద్ధ భూమి",
+   "lang": "te",
+   "releaseDate": "2026-07-10",
+   "year": "2026",
+   "runtime": 182,
+   "genres": [
+    "Action",
+    "History"
+   ],
+   "providers": [
+    {
+     "id": 2336,
+     "name": "JioHotstar"
+    },
+    {
+     "id": 232,
+     "name": "Zee5"
+    }
+   ],
+   "ratings": {
+    "audience": {
+     "imdb": {
+      "value": 7.9,
+      "votes": 41000
+     },
+     "tmdb": {
+      "value": 7.5,
+      "votes": 310
+     },
+     "rtAudience": null,
+     "letterboxd": null
+    },
+    "critics": {
+     "rt": {
+      "value": 88
+     },
+     "metacritic": null
+    }
+   }
+  },
+  {
+   "id": 5112,
+   "title": "Hyderabad Nights",
+   "originalTitle": "హైదరాబాద్ నైట్స్",
+   "lang": "te",
+   "releaseDate": "2026-11-07",
+   "year": "2026",
+   "runtime": 127,
+   "genres": [
+    "Crime",
+    "Thriller"
+   ],
+   "providers": [
+    {
+     "id": 237,
+     "name": "Sony Liv"
+    }
+   ],
+   "ratings": {
+    "audience": {
+     "imdb": {
+      "value": 6.9,
+      "votes": 2200
+     },
+     "tmdb": {
+      "value": 6.7,
+      "votes": 19
+     },
+     "rtAudience": null,
+     "letterboxd": null
+    },
+    "critics": {
+     "rt": null,
+     "metacritic": null
+    }
+   }
+  },
+  {
+   "id": 5201,
+   "title": "Raat Ki Rani",
+   "originalTitle": "रात की रानी",
+   "lang": "hi",
+   "releaseDate": "2026-12-11",
+   "year": "2026",
+   "runtime": 134,
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
+   "providers": [
+    {
+     "id": 8,
+     "name": "Netflix"
+    }
+   ],
+   "ratings": {
+    "audience": {
+     "imdb": {
+      "value": 8,
+      "votes": 25000
+     },
+     "tmdb": {
+      "value": 7.6,
+      "votes": 150
+     },
+     "rtAudience": null,
+     "letterboxd": null
+    },
+    "critics": {
+     "rt": {
+      "value": 91
+     },
+     "metacritic": null
+    }
+   }
+  },
+  {
+   "id": 5202,
+   "title": "Dilli Dhamaka",
+   "originalTitle": "दिल्ली धमाका",
+   "lang": "hi",
+   "releaseDate": "2026-12-02",
+   "year": "2026",
+   "runtime": 128,
+   "genres": [
+    "Action",
+    "Comedy"
+   ],
+   "providers": [
+    {
+     "id": 2336,
+     "name": "JioHotstar"
+    }
+   ],
+   "ratings": {
+    "audience": {
+     "imdb": {
+      "value": 6.3,
+      "votes": 7700
+     },
+     "tmdb": {
+      "value": 6.1,
+      "votes": 52
+     },
+     "rtAudience": null,
+     "letterboxd": null
+    },
+    "critics": {
+     "rt": null,
+     "metacritic": null
+    }
+   }
+  },
+  {
+   "id": 5203,
+   "title": "Chhota Safar",
+   "originalTitle": "छोटा सफ़र",
+   "lang": "hi",
+   "releaseDate": "2026-10-15",
+   "year": "2026",
+   "runtime": 98,
+   "genres": [
+    "Family",
+    "Drama"
+   ],
+   "providers": [
+    {
+     "id": 237,
+     "name": "Sony Liv"
+    },
+    {
+     "id": 232,
+     "name": "Zee5"
+    }
+   ],
+   "ratings": {
+    "audience": {
+     "imdb": {
+      "value": 7.6,
+      "votes": 3400
+     },
+     "tmdb": {
+      "value": 7.2,
+      "votes": 26
+     },
+     "rtAudience": null,
+     "letterboxd": null
+    },
+    "critics": {
+     "rt": null,
+     "metacritic": null
+    }
+   }
+  },
+  {
+   "id": 5204,
+   "title": "Pehli Baarish",
+   "originalTitle": "पहली बारिश",
+   "lang": "hi",
+   "releaseDate": "2026-12-15",
+   "year": "2026",
+   "runtime": 116,
+   "genres": [
+    "Romance"
+   ],
+   "providers": [
+    {
+     "id": 119,
+     "name": "Amazon Prime Video"
+    }
+   ],
+   "ratings": {
+    "audience": {
+     "imdb": null,
+     "tmdb": {
+      "value": 7.4,
+      "votes": 12
+     },
+     "rtAudience": null,
+     "letterboxd": null
+    },
+    "critics": {
+     "rt": null,
+     "metacritic": null
+    }
+   }
+  },
+  {
+   "id": 5205,
+   "title": "Golmaal Junction",
+   "originalTitle": "गोलमाल जंक्शन",
+   "lang": "hi",
+   "releaseDate": "2026-11-14",
+   "year": "2026",
+   "runtime": 141,
+   "genres": [
+    "Comedy"
+   ],
+   "providers": [
+    {
+     "id": 119,
+     "name": "Amazon Prime Video"
+    }
+   ],
+   "ratings": {
+    "audience": {
+     "imdb": {
+      "value": 6.8,
+      "votes": 11000
+     },
+     "tmdb": {
+      "value": 6.4,
+      "votes": 70
+     },
+     "rtAudience": null,
+     "letterboxd": null
+    },
+    "critics": {
+     "rt": null,
+     "metacritic": null
+    }
+   }
+  },
+  {
+   "id": 5206,
+   "title": "Hasee Toh Phasee Express",
+   "originalTitle": "हँसी तो फँसी एक्सप्रेस",
+   "lang": "hi",
+   "releaseDate": "2026-12-06",
+   "year": "2026",
+   "runtime": 122,
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "providers": [
+    {
+     "id": 119,
+     "name": "Amazon Prime Video"
+    }
+   ],
+   "ratings": {
+    "audience": {
+     "imdb": {
+      "value": 7.3,
+      "votes": 4800
+     },
+     "tmdb": {
+      "value": 6.9,
+      "votes": 33
+     },
+     "rtAudience": null,
+     "letterboxd": null
+    },
+    "critics": {
+     "rt": null,
+     "metacritic": null
+    }
+   }
+  },
+  {
+   "id": 5207,
+   "title": "Mumbai Monsoon",
+   "originalTitle": "मुंबई मानसून",
+   "lang": "hi",
+   "releaseDate": "2026-09-05",
+   "year": "2026",
+   "runtime": 151,
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "providers": [
+    {
+     "id": 8,
+     "name": "Netflix"
+    }
+   ],
+   "ratings": {
+    "audience": {
+     "imdb": {
+      "value": 8.4,
+      "votes": 62000
+     },
+     "tmdb": {
+      "value": 7.9,
+      "votes": 420
+     },
+     "rtAudience": null,
+     "letterboxd": null
+    },
+    "critics": {
+     "rt": {
+      "value": 94
+     },
+     "metacritic": null
+    }
+   }
+  },
+  {
+   "id": 5208,
+   "title": "Babuji Ka Scooter",
+   "originalTitle": "बाबूजी का स्कूटर",
+   "lang": "hi",
+   "releaseDate": "2026-11-01",
+   "year": "2026",
+   "runtime": 109,
+   "genres": [
+    "Comedy",
+    "Family"
+   ],
+   "providers": [
+    {
+     "id": 232,
+     "name": "Zee5"
+    }
+   ],
+   "ratings": {
+    "audience": {
+     "imdb": {
+      "value": 5.2,
+      "votes": 2900
+     },
+     "tmdb": {
+      "value": 5.5,
+      "votes": 18
+     },
+     "rtAudience": null,
+     "letterboxd": null
+    },
+    "critics": {
+     "rt": null,
+     "metacritic": null
+    }
+   }
+  },
+  {
+   "id": 5209,
+   "title": "Kashmir Ki Kali",
+   "originalTitle": "कश्मीर की कली",
+   "lang": "hi",
+   "releaseDate": "2026-08-14",
+   "year": "2026",
+   "runtime": 143,
+   "genres": [
+    "Romance",
+    "Drama"
+   ],
+   "providers": [
+    {
+     "id": 237,
+     "name": "Sony Liv"
+    }
+   ],
+   "ratings": {
+    "audience": {
+     "imdb": {
+      "value": 6.5,
+      "votes": 1900
+     },
+     "tmdb": {
+      "value": 6.3,
+      "votes": 14
+     },
+     "rtAudience": null,
+     "letterboxd": null
+    },
+    "critics": {
+     "rt": null,
+     "metacritic": null
+    }
+   }
+  },
+  {
+   "id": 5210,
+   "title": "Sarhad",
+   "originalTitle": "सरहद",
+   "lang": "hi",
+   "releaseDate": "2026-06-27",
+   "year": "2026",
+   "runtime": 160,
+   "genres": [
+    "Action",
+    "War"
+   ],
+   "providers": [
+    {
+     "id": 119,
+     "name": "Amazon Prime Video"
+    }
+   ],
+   "ratings": {
+    "audience": {
+     "imdb": {
+      "value": 7.2,
+      "votes": 33000
+     },
+     "tmdb": {
+      "value": 7,
+      "votes": 260
+     },
+     "rtAudience": null,
+     "letterboxd": null
+    },
+    "critics": {
+     "rt": {
+      "value": 79
+     },
+     "metacritic": null
+    }
+   }
+  },
+  {
+   "id": 5211,
+   "title": "Lucknow Lockdown",
+   "originalTitle": "लखनऊ लॉकडाउन",
+   "lang": "hi",
+   "releaseDate": "2026-12-17",
+   "year": "2026",
+   "runtime": 104,
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "providers": [
+    {
+     "id": 2336,
+     "name": "JioHotstar"
+    }
+   ],
+   "ratings": {
+    "audience": {
+     "imdb": null,
+     "tmdb": null,
+     "rtAudience": null,
+     "letterboxd": null
+    },
+    "critics": {
+     "rt": null,
+     "metacritic": null
+    }
+   }
+  },
+  {
+   "id": 5212,
+   "title": "Maa Ka Laadla",
+   "originalTitle": "माँ का लाडला",
+   "lang": "hi",
+   "releaseDate": "2026-10-24",
+   "year": "2026",
+   "runtime": 137,
+   "genres": [
+    "Family",
+    "Drama"
+   ],
+   "providers": [
+    {
+     "id": 8,
+     "name": "Netflix"
+    }
+   ],
+   "ratings": {
+    "audience": {
+     "imdb": {
+      "value": 7.8,
+      "votes": 14000
+     },
+     "tmdb": {
+      "value": 7.3,
+      "votes": 95
+     },
+     "rtAudience": null,
+     "letterboxd": null
+    },
+    "critics": {
+     "rt": null,
+     "metacritic": null
+    }
+   }
+  },
+  {
+   "id": 5301,
+   "title": "The Quiet Harbour",
+   "originalTitle": "The Quiet Harbour",
+   "lang": "en",
+   "releaseDate": "2026-11-29",
+   "year": "2026",
+   "runtime": 112,
+   "genres": [
+    "Drama"
+   ],
+   "providers": [
+    {
+     "id": 8,
+     "name": "Netflix"
+    }
+   ],
+   "ratings": {
+    "audience": {
+     "imdb": {
+      "value": 8.7,
+      "votes": 91000
+     },
+     "tmdb": {
+      "value": 8.1,
+      "votes": 1400
+     },
+     "rtAudience": null,
+     "letterboxd": null
+    },
+    "critics": {
+     "rt": {
+      "value": 93
+     },
+     "metacritic": {
+      "value": 81
+     }
+    }
+   }
+  },
+  {
+   "id": 5302,
+   "title": "Northern Lights Run",
+   "originalTitle": "Northern Lights Run",
+   "lang": "en",
+   "releaseDate": "2026-10-20",
+   "year": "2026",
+   "runtime": 131,
+   "genres": [
+    "Thriller",
+    "Action"
+   ],
+   "providers": [
+    {
+     "id": 2336,
+     "name": "JioHotstar"
+    }
+   ],
+   "ratings": {
+    "audience": {
+     "imdb": {
+      "value": 6.9,
+      "votes": 22000
+     },
+     "tmdb": {
+      "value": 6.6,
+      "votes": 610
+     },
+     "rtAudience": null,
+     "letterboxd": null
+    },
+    "critics": {
+     "rt": {
+      "value": 64
+     },
+     "metacritic": {
+      "value": 58
+     }
+    }
+   }
+  },
+  {
+   "id": 5303,
+   "title": "Paper Planets",
+   "originalTitle": "Paper Planets",
+   "lang": "en",
+   "releaseDate": "2026-12-04",
+   "year": "2026",
+   "runtime": 96,
+   "genres": [
+    "Animation",
+    "Family"
+   ],
+   "providers": [
+    {
+     "id": 119,
+     "name": "Amazon Prime Video"
+    }
+   ],
+   "ratings": {
+    "audience": {
+     "imdb": {
+      "value": 7.6,
+      "votes": 18000
+     },
+     "tmdb": {
+      "value": 7.4,
+      "votes": 380
+     },
+     "rtAudience": null,
+     "letterboxd": null
+    },
+    "critics": {
+     "rt": {
+      "value": 89
+     },
+     "metacritic": null
+    }
+   }
+  },
+  {
+   "id": 5304,
+   "title": "Salt and Static",
+   "originalTitle": "Salt and Static",
+   "lang": "en",
+   "releaseDate": "2026-09-25",
+   "year": "2026",
+   "runtime": 148,
+   "genres": [
+    "Science Fiction",
+    "Thriller"
+   ],
+   "providers": [
+    {
+     "id": 8,
+     "name": "Netflix"
+    }
+   ],
+   "ratings": {
+    "audience": {
+     "imdb": {
+      "value": 7.1,
+      "votes": 54000
+     },
+     "tmdb": {
+      "value": 6.9,
+      "votes": 900
+     },
+     "rtAudience": null,
+     "letterboxd": null
+    },
+    "critics": {
+     "rt": {
+      "value": 71
+     },
+     "metacritic": {
+      "value": 66
+     }
+    }
+   }
+  },
+  {
+   "id": 5305,
+   "title": "Midnight at Marlowe's",
+   "originalTitle": "Midnight at Marlowe's",
+   "lang": "en",
+   "releaseDate": "2026-12-10",
+   "year": "2026",
+   "runtime": 105,
+   "genres": [
+    "Mystery",
+    "Comedy"
+   ],
+   "providers": [
+    {
+     "id": 119,
+     "name": "Amazon Prime Video"
+    }
+   ],
+   "ratings": {
+    "audience": {
+     "imdb": {
+      "value": 7.9,
+      "votes": 12000
+     },
+     "tmdb": {
+      "value": 7.5,
+      "votes": 210
+     },
+     "rtAudience": null,
+     "letterboxd": null
+    },
+    "critics": {
+     "rt": {
+      "value": 86
+     },
+     "metacritic": null
+    }
+   }
+  },
+  {
+   "id": 5306,
+   "title": "Iron Orchard",
+   "originalTitle": "Iron Orchard",
+   "lang": "en",
+   "releaseDate": "2026-08-08",
+   "year": "2026",
+   "runtime": 139,
+   "genres": [
+    "Action"
+   ],
+   "providers": [
+    {
+     "id": 2336,
+     "name": "JioHotstar"
+    }
+   ],
+   "ratings": {
+    "audience": {
+     "imdb": {
+      "value": 5.8,
+      "votes": 40000
+     },
+     "tmdb": {
+      "value": 5.9,
+      "votes": 700
+     },
+     "rtAudience": null,
+     "letterboxd": null
+    },
+    "critics": {
+     "rt": {
+      "value": 42
+     },
+     "metacritic": {
+      "value": 45
+     }
+    }
+   }
+  },
+  {
+   "id": 5307,
+   "title": "Small Hours",
+   "originalTitle": "Small Hours",
+   "lang": "en",
+   "releaseDate": "2026-11-15",
+   "year": "2026",
+   "runtime": 101,
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "providers": [
+    {
+     "id": 350,
+     "name": "Apple TV Plus"
+    }
+   ],
+   "ratings": {
+    "audience": {
+     "imdb": {
+      "value": 7.4,
+      "votes": 6100
+     },
+     "tmdb": {
+      "value": 7.1,
+      "votes": 140
+     },
+     "rtAudience": null,
+     "letterboxd": null
+    },
+    "critics": {
+     "rt": {
+      "value": 82
+     },
+     "metacritic": null
+    }
+   }
+  },
+  {
+   "id": 5308,
+   "title": "The Long Field",
+   "originalTitle": "The Long Field",
+   "lang": "en",
+   "releaseDate": "2026-07-03",
+   "year": "2026",
+   "runtime": 158,
+   "genres": [
+    "Drama",
+    "Sport"
+   ],
+   "providers": [
+    {
+     "id": 237,
+     "name": "Sony Liv"
+    }
+   ],
+   "ratings": {
+    "audience": {
+     "imdb": {
+      "value": 7,
+      "votes": 9000
+     },
+     "tmdb": {
+      "value": 6.8,
+      "votes": 160
+     },
+     "rtAudience": null,
+     "letterboxd": null
+    },
+    "critics": {
+     "rt": null,
+     "metacritic": null
+    }
+   }
+  },
+  {
+   "id": 5309,
+   "title": "Kitchen Confidential Club",
+   "originalTitle": "Kitchen Confidential Club",
+   "lang": "en",
+   "releaseDate": "2026-10-02",
+   "year": "2026",
+   "runtime": 94,
+   "genres": [
+    "Comedy"
+   ],
+   "providers": [
+    {
+     "id": 8,
+     "name": "Netflix"
+    }
+   ],
+   "ratings": {
+    "audience": {
+     "imdb": {
+      "value": 6.4,
+      "votes": 15000
+     },
+     "tmdb": {
+      "value": 6.2,
+      "votes": 240
+     },
+     "rtAudience": null,
+     "letterboxd": null
+    },
+    "critics": {
+     "rt": null,
+     "metacritic": null
+    }
+   }
+  },
+  {
+   "id": 5310,
+   "title": "Glass Tide",
+   "originalTitle": "Glass Tide",
+   "lang": "en",
+   "releaseDate": "2026-12-13",
+   "year": "2026",
+   "runtime": 119,
+   "genres": [
+    "Thriller"
+   ],
+   "providers": [
+    {
+     "id": 2336,
+     "name": "JioHotstar"
+    }
+   ],
+   "ratings": {
+    "audience": {
+     "imdb": {
+      "value": 7.2,
+      "votes": 950
+     },
+     "tmdb": {
+      "value": 6.9,
+      "votes": 40
+     },
+     "rtAudience": null,
+     "letterboxd": null
+    },
+    "critics": {
+     "rt": null,
+     "metacritic": null
+    }
+   }
+  },
+  {
+   "id": 5311,
+   "title": "Wild Frontier",
+   "originalTitle": "Wild Frontier",
+   "lang": "en",
+   "releaseDate": "2026-06-12",
+   "year": "2026",
+   "runtime": 126,
+   "genres": [
+    "Adventure",
+    "Family"
+   ],
+   "providers": [
+    {
+     "id": 2336,
+     "name": "JioHotstar"
+    }
+   ],
+   "ratings": {
+    "audience": {
+     "imdb": {
+      "value": 7.8,
+      "votes": 70000
+     },
+     "tmdb": {
+      "value": 7.6,
+      "votes": 1100
+     },
+     "rtAudience": null,
+     "letterboxd": null
+    },
+    "critics": {
+     "rt": {
+      "value": 90
+     },
+     "metacritic": null
+    }
+   }
+  },
+  {
+   "id": 5312,
+   "title": "Echo Valley",
+   "originalTitle": "Echo Valley",
+   "lang": "en",
+   "releaseDate": "2026-11-03",
+   "year": "2026",
+   "runtime": 133,
+   "genres": [
+    "Horror"
+   ],
+   "providers": [
+    {
+     "id": 119,
+     "name": "Amazon Prime Video"
+    }
+   ],
+   "ratings": {
+    "audience": {
+     "imdb": {
+      "value": 6,
+      "votes": 8000
+     },
+     "tmdb": {
+      "value": 5.8,
+      "votes": 190
+     },
+     "rtAudience": null,
+     "letterboxd": null
+    },
+    "critics": {
+     "rt": {
+      "value": 48
+     },
+     "metacritic": null
+    }
+   }
+  }
+ ]
+}

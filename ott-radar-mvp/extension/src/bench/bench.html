@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>OTT Radar · Model benchmark</title>
+    <link rel="stylesheet" href="bench.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <header class="head">
+        <img src="../../icons/icon48.png" alt="" width="40" height="40" />
+        <div>
+          <h1>Model benchmark</h1>
+          <p class="muted" id="intro">Runs the baseline task set on each model and records success, valid-JSON rate, latency and cost.</p>
+        </div>
+      </header>
+
+      <section class="card">
+        <h2>Setup</h2>
+        <div id="models" class="models"></div>
+        <div class="grid">
+          <label>JSON mode
+            <select id="mode">
+              <option value="prompt">Schema in the prompt</option>
+              <option value="native">Provider's JSON-schema mode</option>
+            </select>
+          </label>
+          <label>Runs per task
+            <select id="runs">
+              <option value="1">1</option>
+              <option value="3">3</option>
+            </select>
+          </label>
+          <label>Gemini thinking
+            <select id="thinking">
+              <option value="low" selected>Low</option>
+              <option value="medium">Medium</option>
+            </select>
+          </label>
+          <label>Pacing
+            <select id="pacing">
+              <option value="free" selected>Free tier: space out requests</option>
+              <option value="none">Paid tier: no waiting</option>
+            </select>
+          </label>
+        </div>
+        <div class="actions">
+          <button id="runBtn" class="primary" type="button">Run benchmark</button>
+          <span id="estimate" class="muted small"></span>
+        </div>
+        <details class="tasks">
+          <summary>See the tasks</summary>
+          <ol id="taskList"></ol>
+        </details>
+      </section>
+
+      <section id="liveCard" class="card" hidden>
+        <h2>Running</h2>
+        <progress id="progress" value="0" max="1"></progress>
+        <p id="progressText" class="muted small" aria-live="polite"></p>
+        <pre id="liveText" class="live"></pre>
+      </section>
+
+      <section id="resultsCard" class="card" hidden>
+        <h2>Results</h2>
+        <p id="runInfo" class="muted small"></p>
+        <div class="table-wrap"><table id="summary"></table></div>
+        <div class="actions">
+          <button id="copyMd" type="button">Copy table as Markdown</button>
+          <button id="dlCsv" type="button">Download CSV</button>
+          <button id="dlJson" type="button">Download JSON</button>
+          <span id="copyNote" class="muted small" role="status"></span>
+        </div>
+        <h3>Per task</h3>
+        <div class="table-wrap"><table id="detail"></table></div>
+        <p class="muted small">
+          Success = the final reply passes validation (JSON, schema, real catalog movies) and every check for that task.
+          Latency = sending to last token, both attempts together; waiting for rate limits is not counted.
+          Cost at list price = what the tokens would cost on the paid tier (thinking/reasoning tokens count as output). On free tiers you pay $0.
+        </p>
+      </section>
+    </main>
+    <script type="module" src="bench.js"></script>
+  </body>
+</html>

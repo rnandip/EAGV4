@@ -1,0 +1,13 @@
+{
+  "name": "ott-radar-mvp",
+  "version": "0.4.1",
+  "private": true,
+  "type": "module",
+  "description": "Chrome extension: newest Telugu, Hindi and English movies on Indian OTT platforms, with ratings.",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "zip": "cd extension && zip -r ../ott-radar-extension.zip . -x '.*'",
+    "bench": "node bench/run.mjs",
+    "bench:mock": "node bench/run.mjs --mock"
+  }
+}

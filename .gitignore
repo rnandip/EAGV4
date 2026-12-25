@@ -1,0 +1,12 @@
+# Dependencies and build output
+node_modules/
+*.zip
+
+# Local secrets (API keys live in the browser, never in this repo)
+.env
+.env.*
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini
