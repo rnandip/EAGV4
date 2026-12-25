@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Why Did It Move? Stock News Agent",
+  "version": "1.0",
+  "description": "Links a month of news about an NSE stock to its daily price moves.",
+  "permissions": ["sidePanel"],
+  "host_permissions": ["http://127.0.0.1:8000/*"],
+  "background": { "service_worker": "background.js" },
+  "side_panel": { "default_path": "panel.html" },
+  "action": { "default_title": "Open Why Did It Move?" },
+  "icons": { "128": "icon.png" }
+}

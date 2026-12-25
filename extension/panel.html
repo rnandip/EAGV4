@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why Did It Move?</title>
+<link rel="stylesheet" href="panel.css">
+</head>
+<body>
+<header>
+  <h1>Why did it move?</h1>
+  <p>A month of news, matched to daily NSE prices.</p>
+</header>
+
+<form id="form">
+  <label for="question">Stock name or question</label>
+  <div class="row">
+    <input id="question" placeholder="Infosys" maxlength="300" minlength="2" required autocomplete="off">
+    <button id="run">Research</button>
+  </div>
+  <div class="examples">
+    <button type="button">Infosys</button>
+    <button type="button">Reliance</button>
+    <button type="button">HDFC Bank</button>
+  </div>
+</form>
+
+<main>
+  <p id="status" role="status"></p>
+  <section id="answer" hidden>
+    <h2 id="title"></h2>
+    <p id="summary"></p>
+    <figure id="chart"></figure>
+    <h3 id="matches-title">News matched to trading days</h3>
+    <ul id="matches"></ul>
+    <p class="note">News that coincides with a move did not necessarily cause it. Not investment advice.</p>
+  </section>
+  <section id="chain" hidden>
+    <div class="chain-head">
+      <h2>Reasoning chain</h2>
+      <button type="button" id="copy">Copy log</button>
+    </div>
+    <ol id="steps"></ol>
+  </section>
+</main>
+<script src="panel.js"></script>
+</body>
+</html>
